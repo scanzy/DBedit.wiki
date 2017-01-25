@@ -1,3 +1,5 @@
+This configuration files stores data about database and general settings like language.
+
 Example:
 
 ```xml
