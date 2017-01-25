@@ -22,15 +22,21 @@ Example:
 
 #Entitytype prototype
 
-##Required tags
-
 ###`<displayname>`
 ###`<displayone>`
 ###`<alias>`
 ###`<table>`
 ###`<columns>`
-###`<>`
-###`<>`
-###`<>`
-###`<>`
-##Optional tags
+###`<description>`
+###`<badgesize>`
+###`<showcount>`
+###`<orderby>`
+###`<searchminrows>`
+###`<searchhint>`
+###`<emptysethint>`
+###`<random>`
+###`<add>`
+###`<new>`
+###`<edit>`
+###`<hidelinkboxes>`
+###`<defaultlinked>`
