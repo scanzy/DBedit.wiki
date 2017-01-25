@@ -11,6 +11,14 @@ Example:
             <surname>White</surname>
             <pwd>bob's password</pwd>
         </bob>
+        <jack>
+            <name>Jack</name>
+            <surname>Back</surname>
+            <pwd>jack's password</pwd>
+        </jack>
+
+        ... [other admins here]     
+
     </admins>
     <editors>
         <al>
@@ -18,6 +26,9 @@ Example:
             <surname>Green</surname>
             <pwd>al's password</pwd>
         </al>
+
+        ... [other editors here]
+
     </editors>
     <viewers>
         <joe>
@@ -25,6 +36,9 @@ Example:
             <surname>Black</surname>
             <pwd>joe's password</pwd>
         </joe>
+
+        ... [other viewers here]
+
     </viewers>
 </root>
 ```
