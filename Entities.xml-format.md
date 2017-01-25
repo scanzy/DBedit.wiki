@@ -26,8 +26,11 @@ Example:
 
 ###`<displayname>`
 ###`<displayone>`
+###`<alias>`
+###`<table>`
+###`<columns>`
 ###`<>`
 ###`<>`
 ###`<>`
-
+###`<>`
 ##Optional tags
