@@ -1,5 +1,3 @@
-#Config.xml format
-
 Example:
 
 ```xml
