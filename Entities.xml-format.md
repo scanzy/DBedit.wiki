@@ -22,8 +22,6 @@ Example:
 
 #Entitytype prototype
 
-##Required tags
-
 ###`<displayname>`
 Name (plural) for entities of this type, this will be displayed in Dashboard and as a title in entities list. 
 
@@ -70,7 +68,7 @@ Example: `<badgesize>2<badgesize>`
 ###`<showcount>`
 Default: false
 
-If set to true, displays entities count (of this entitytype) in Dashboard.
+Set to _true_: Displays entities count (of this entitytype) in Dashboard.
 
 Example: `<showcount>true</showcount>`
 
@@ -100,10 +98,63 @@ Special values: 0 = always show search texbox, [empty] = search box disabled
 Example: `<searchminrows>10</searchminrows>`
 
 ###`<searchhint>`
+Default: [not set]
+
+Hint displayed inside search textbox. If not set `"Search..."` will be displayed.
+
+Example: `<searchhint>Search people...</searchhint>`
+
 ###`<emptysethint>`
+Default: [not set]
+
+Hint displayed if there are no entities of this types. If not set `"There are currently no items."` will be displayed.
+
+Example: `<emptysethint>There are no people at the moment</emptysethint>`
+
 ###`<random>`
+Default: 0
+
+Number of small badges with aliases of random entities of this type (used as an example) displayed in Dashboard.
+
+Example: `<random>3<random>`
+
 ###`<add>`
+Default: [not set]
+
+Text displayed on button to create a new entity of this type. If not set `"Add"` would be displayed.
+
+Example: `<add>Add person</add>`
+
 ###`<new>`
+Default: [not set]
+
+Title displayed when creating a new entity of this type. If not set `"New"` would be displayed.
+
+Example: `<add>New person</add>`
+
 ###`<edit>`
+Default: [not set]
+
+Text displayed on button to edit an entity. If not set `"Edit"` would be displayed.
+
+Example: `<edit>Edit person data</edit>`
+
 ###`<hidelinkboxes>`
+Default: false
+
+Set to _true_: All tables with entities linked to the current one will be displayed in details page, so linkboxes to view linked entities in a different page will be hidden.
+
+Use this option if there would be not so many linked entities, so they can be displayed together.
+
+Example: `<hidelinkboxes>true</hidelinkboxes>`
+
 ###`<defaultlinked>`
+Default: [not set]
+
+Set to _true_: When clicking on some entity (row in tables of entities) details page will be skipped, so you will be redirected to the specified _linked-entitytype_ links page. Buttons to edit or delete entity will be displayed in rows of entities table.
+
+Use this option if this entitytype is linked to only one another type, and if this type has not so many columns.
+
+Since details page would be skipped, we strongly recommend **not** to use `<showinlist>false</showinlist>` inside `<columns>` for this type: you won't see these columns in any table.
+
+Example: `<defaultlinked>people</defaultlinked>`
