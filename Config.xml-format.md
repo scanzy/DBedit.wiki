@@ -30,11 +30,13 @@ The title of this database. This will be shown as a title in every page (also in
 ##Optional tags
 
 ###`<global><landpage>`
-By default (without tag or with tag empty) users are redirected to Dashboard page after login.
+Default: [empty] 
+Users are redirected to Dashboard page after login.
 
 You can set _mytype_ to be redirected to _mytype_ entries list page after login, where _mytype_ is some entitytype.
 
 ###`<global><lang>`
-By default (without tag or with tag empty) language is auto detected (based on browser and system settings), then page is translated with data from json files from locales folder.
+Default: [empty] Language is auto detected (based on browser and system settings)
 
-You can set _mylang_ to translate pages using data from _mylang_.json file in locales folder. 
+Pages are translated with data from json files from locales folder.
+You can set _mylang_ to translate pages in the specified language. 
