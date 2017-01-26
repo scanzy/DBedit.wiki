@@ -158,3 +158,149 @@ Use this option if this entitytype is linked to only one another type, and if th
 Since details page would be skipped, we strongly recommend **not** to use `<showinlist>false</showinlist>` inside `<columns>` for this type: you won't see these columns in any table.
 
 Example: `<defaultlinked>people</defaultlinked>`
+
+#Full example
+
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<root>
+    <people>
+        <displayname>People</displayname>
+        <displayone>Person</displayone>
+        <alias>%name% %surname%</alias>
+        <table>People</table>   
+        <columns>
+            <name>
+                <displayname>Name</displayname>
+                <type>string</type>
+                <length>20</length>
+                <allowempty>false</allowempty>
+                <unique>false</unique>
+                <showinlist>true</showinlist>
+            </name>
+            <surname>
+                <displayname>Surname</displayname>
+                <type>string</type>
+                <length>20</length>
+                <allowempty>false</allowempty>
+                <unique>false</unique>
+                <showinlist>true</showinlist>
+            </surname>
+            <gender>
+                <displayname>Gender</displayname>
+                <type>select</type>
+                <options>
+                    <male>
+                        <text>Male</text>
+                    </male>
+                    <female>
+                        <text>Female</text>
+                    </female>
+                </options>
+                <allowempty>false</allowempty>
+                <unique>false</unique>
+                <showinlist>true</showinlist>
+            </gender>
+            <cardnumber>
+                <displayname>Card number</displayname>
+                <shortname>Card no.</shortname>
+                <type>int</type>
+                <length>20</length>
+                <allowempty>false</allowempty>
+                <unique>true</unique>
+                <min>0</min>
+                <max>1000</max>
+                <showinlist>false</showinlist>
+            </cardnumber>
+            <birth>
+                <displayname>Date of birth</displayname>
+                <type>date</type>
+                <allowempty>true</allowempty>
+                <unique>false</unique>
+                <showinlist>true</showinlist>
+            </birth>
+            <role>
+                <displayname>Role</displayname>
+                <type>select</type>
+                <options>
+                    <manager_1>
+                        <text>Manager</text>
+                    </manager_1>
+                    <submanager_2>
+                        <text>Submanager</text>
+                    </submanager_2>
+                    <employee_3>
+                        <text>Employee</text>
+                    </employee_3>
+                    <customer_4>
+                        <text>Customer</text>
+                    </customer_4>
+                    <homeless_5>
+                        <text>Homeless</text>
+                    </homeless_5>
+                </options>
+                <allowempty>false</allowempty>
+                <unique>false</unique>
+                <showinlist>true</showinlist>
+            </role>
+            <goodboy>
+                <displayname>Is good boy</displayname>
+                <type>bool</type>
+                <on>
+                    <text>Good boy</text>
+                    <style>success</style>
+                </on>
+                <off>
+                    <text>Bad boy</text>
+                    <style>danger</style>
+                </off>
+                <allowempty>false</allowempty>
+                <unique>false</unique>
+                <showinlist>false</showinlist>
+            </goodboy>
+        </columns>
+        <description>People and data about them</description>
+        <badgesize>3</badgesize>
+        <showcount>true</showcount>
+        <orderby>
+            <column>surname</column>
+            <reverse>false</reverse>
+        </orderby>
+        <searchminrows>1</searchminrows>
+        <searchhint>Search people...</searchhint>
+        <emptysethint>There are no people at the moment.</emptysethint>
+        <random>2</random>
+        <add>Add person</add>
+        <new>New person</new>
+        <edit>Edit person</edit>
+        <hidelinkboxes>true</hidelinkboxes>
+    </people>
+    <payments>
+        <displayname>Payments</displayname>
+        <displayone>Payment</displayone>
+        <alias>%subject%</alias>
+        <table>Payments</table>
+        <columns>
+            <subject>
+                <displayname>Subject</displayname>
+                <type>string</type>
+                <length>100</length>
+                <allowempty>false</allowempty>
+                <unique>true</unique>
+                <showinlist>true</showinlist>
+            </subject>
+        </columns>
+        <description>Payments with many details.</description>
+        <badgesize>1</badgesize>
+        <showcount>false</showcount>
+        <searchminrows>5</searchminrows>
+        <searchhint>Search payments...</searchhint>
+        <emptysethint>There are no payments at the moment.</emptysethint>
+        <random>3</random>
+        <add>Add payment</add>
+        <new>New payment</new>
+        <edit>Edit payment</edit>
+        <defaultlinked>people</defaultlinked>
+    </payments>
+</root>
+```
