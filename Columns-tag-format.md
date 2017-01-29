@@ -32,14 +32,7 @@ Name for this column, to be displayed as label in new/edit form.
 Example: `<displayname>Age</displayname>`
 
 ###`<type>`
-Data type of this column. Avaliable types:
-
-- [string](#string)
-- [text](#text)
-- [int](#int)
-- [bool](#bool)
-- [date](#date)
-- [select](#select)
+Data type of this column. See [[Columns data types|Columns-data-types]]
 
 Note: setting wrong column types would cause **server errors**, so the entire application may not work.
 
@@ -85,21 +78,6 @@ Hides this column from entities table: this column will be displayed only in det
 It's **not** recommended to set this tag to _false_ for columns with **important data**, like _name_.
 
 Example: `<unique>false</unique>`
-
-#Column data types
-
-##String
-
-##Text
-
-##Int
-
-##Bool
-
-##Date
-
-##Select
-
 
 #Full example
 
