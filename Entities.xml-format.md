@@ -22,6 +22,8 @@ Example:
 
 #Entitytype prototype
 
+##Required tags
+
 ###`<displayname>`
 Name (plural) for entities of this type, this will be displayed in Dashboard and as a title in entities list. 
 
@@ -31,13 +33,6 @@ Example: `<displayname>People</displayname>`
 Name (singular) for entities of this type, this will be displayed in table headings. 
 
 Example: `<displayone>Person</displayone>`
-
-###`<description>`
-Default: [empty]
-
-Description of this entitytype, displayed in Dashboard, under displayname.
-
-Example: `<description>All information and details about people</description>`
 
 ###`<table>`
 Database table used to store entries of this entitytype. 
@@ -57,6 +52,15 @@ Example: `<alias>%name% %surname%</alias>`
 So with `name = "John"`, `surname = "Smith"`
 
 Alias would be `"John Smith"`
+
+##Optional tags
+
+###`<description>`
+Default: [empty]
+
+Description of this entitytype, displayed in Dashboard, under displayname.
+
+Example: `<description>All information and details about people</description>`
 
 ###`<badgesize>`
 Default: 1
