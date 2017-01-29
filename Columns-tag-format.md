@@ -89,7 +89,6 @@ Example: `<unique>false</unique>`
                 <length>20</length>
                 <allowempty>false</allowempty>
                 <unique>false</unique>
-                <showinlist>true</showinlist>
             </name>
             <gender>
                 <displayname>Gender</displayname>
@@ -104,25 +103,22 @@ Example: `<unique>false</unique>`
                 </options>
                 <allowempty>false</allowempty>
                 <unique>false</unique>
-                <showinlist>true</showinlist>
             </gender>
             <cardnumber>
                 <displayname>Card number</displayname>
                 <shortname>Card no.</shortname>
                 <type>int</type>
-                <length>20</length>
+                <length>3</length>
                 <allowempty>false</allowempty>
                 <unique>true</unique>
                 <min>0</min>
-                <max>1000</max>
-                <showinlist>true</showinlist>
+                <max>10000000</max>
             </cardnumber>
             <birth>
                 <displayname>Date of birth</displayname>
                 <type>date</type>
                 <allowempty>true</allowempty>
                 <unique>false</unique>
-                <showinlist>true</showinlist>
             </birth>
             <role>
                 <displayname>Role</displayname>
@@ -146,7 +142,6 @@ Example: `<unique>false</unique>`
                 </options>
                 <allowempty>false</allowempty>
                 <unique>false</unique>
-                <showinlist>true</showinlist>
             </role>
             <goodboy>
                 <displayname>Is good boy</displayname>
@@ -161,7 +156,6 @@ Example: `<unique>false</unique>`
                 </off>
                 <allowempty>false</allowempty>
                 <unique>false</unique>
-                <showinlist>false</showinlist>
             </goodboy>
             <moreinfo>
                 <displayname>More info</displayname>
@@ -169,6 +163,5 @@ Example: `<unique>false</unique>`
                 <length>2000</length>
                 <allowempty>true</allowempty>
                 <unique>false</unique>
-                <showinlist>false</showinlist>
             </moreinfo>
         </columns>
