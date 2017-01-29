@@ -76,6 +76,9 @@ Column type in database: **tinyint** (int with length 1)
 Required tags to specify text and style for _true_ (on) and _false (off) options.
 
 ###`<text>`
+Required tag to set the displayname of the option inside this tag.
+
+Example: `<on><text>Yes</text></on>`
 
 ###`<style>`
 Optional tag. Used to set some background color to options. Avaliable colors:
@@ -119,4 +122,141 @@ Selectable value from a pre-defined set, recommended for categories (eg. Manager
 Column type in database: **varchar**
 
 ##`<options>`
-Required tag to specify options to select.
+Required tag: place options tags (tag name is option name) inside this. 
+
+Example:
+
+```xml
+<options>
+    <manager>
+        ... [info about manager option]
+    </manager>
+    <director>
+        ... [info about director option]
+    </director>
+    <customer>
+        ... [info about customer option]
+    </customer>
+    
+    ... [other options here]
+</options>
+```
+
+To set text and style, use the same syntax as [Bool](#bool), with `<text>` and `<style>`.
+
+Example:
+
+```xml
+<manager>
+    <text>Manager</text>
+    <style>primary</style>
+</manager>
+```
+
+Option values will be sorted alphabetically (using option name, not text). If you want them to be sorted in a different way, you can set your custom order with numbers in option tag, after _ (like below).
+
+```xml
+<options>
+    <manager_1>
+        ... 
+    </manager_1>
+    <director_2>
+        ...
+    </director_2>
+    <customer_3>
+        ... 
+    </customer_3>
+    
+    ... 
+</options>
+```
+
+If you have more than 10 options, make sure every options has the same amount of digits, so use 01, 02, etc.
+
+#Full example
+
+```xml
+        <columns>
+            <name>
+                <displayname>Name</displayname>
+                <type>string</type>
+                <length>20</length>
+                <allowempty>false</allowempty>
+                <unique>false</unique>
+            </name>
+            <surname>
+                <displayname>Surname</displayname>
+                <type>string</type>
+                <length>20</length>
+                <allowempty>false</allowempty>
+                <unique>false</unique>
+            </surname>
+            <gender>
+                <displayname>Gender</displayname>
+                <type>select</type>
+                <options>
+                    <male>
+                        <text>Male</text>
+                        <style>primary</style>
+                    </male>
+                    <female>
+                        <text>Female</text>
+                        <style>danger</style>
+                    </female>
+                </options>
+                <allowempty>false</allowempty>
+                <unique>false</unique>
+            </gender>
+            <cardnumber>
+                <displayname>Card number</displayname>
+                <shortname>Card no.</shortname>
+                <type>int</type>
+                <length>3</length>
+                <allowempty>false</allowempty>
+                <unique>true</unique>
+                <min>0</min>
+                <max>10000000</max>
+            </cardnumber>
+            <birth>
+                <displayname>Date of birth</displayname>
+                <type>date</type>
+                <allowempty>true</allowempty>
+                <unique>false</unique>
+            </birth>
+            <role>
+                <displayname>Role</displayname>
+                <type>select</type>
+                <options>
+                    <manager_1>
+                        <text>Manager</text>
+                        <style>primary</style>
+                    </manager_1>
+                    <submanager_2>
+                        <text>Submanager</text>
+                        <style>success</style>
+                    </submanager_2>
+                    <employee_3>
+                        <text>Employee</text>
+                        <style>info</style>
+                    </employee_3>
+                    <customer_4>
+                        <text>Customer</text>
+                        <style>warning</style>
+                    </customer_4>
+                    <homeless_5>
+                        <text>Homeless</text>
+                        <style>default</style>
+                    </homeless_5>
+                </options>
+                <allowempty>false</allowempty>
+                <unique>false</unique>
+            </role>
+            <about>
+                <displayname>About</displayname>
+                <type>text</type>
+                <length>2000</length>
+                <allowempty>true</allowempty>
+                <unique>false</unique>
+            </about>
+        </columns>
+```
