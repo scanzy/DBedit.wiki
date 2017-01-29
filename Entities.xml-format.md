@@ -47,7 +47,7 @@ Note: wrong table names would cause **server errors**, so the entire application
 Example: `<table>People</table>`
 
 ###`<columns>`
-List of columns to be read from database. See below for more info
+List of columns to be read from database. See [[Columns tag format|Columns-tag-format]] for more info
 
 ###`<alias>`
 Used to get entities display names. Just write column names inside **% %**, for each entity every %_column-name_% will be replaced with entity data.
