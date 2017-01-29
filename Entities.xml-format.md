@@ -192,9 +192,11 @@ Example: `<defaultlinked>people</defaultlinked>`
                 <options>
                     <male>
                         <text>Male</text>
+                        <style>primary</style>
                     </male>
                     <female>
                         <text>Female</text>
+                        <style>danger</style>
                     </female>
                 </options>
                 <allowempty>false</allowempty>
@@ -205,11 +207,11 @@ Example: `<defaultlinked>people</defaultlinked>`
                 <displayname>Card number</displayname>
                 <shortname>Card no.</shortname>
                 <type>int</type>
-                <length>20</length>
+                <length>3</length>
                 <allowempty>false</allowempty>
                 <unique>true</unique>
                 <min>0</min>
-                <max>1000</max>
+                <max>10000000</max>
                 <showinlist>false</showinlist>
             </cardnumber>
             <birth>
@@ -225,18 +227,23 @@ Example: `<defaultlinked>people</defaultlinked>`
                 <options>
                     <manager_1>
                         <text>Manager</text>
+                        <style>primary</style>
                     </manager_1>
                     <submanager_2>
                         <text>Submanager</text>
+                        <style>success</style>
                     </submanager_2>
                     <employee_3>
                         <text>Employee</text>
+                        <style>info</style>
                     </employee_3>
                     <customer_4>
                         <text>Customer</text>
+                        <style>warning</style>
                     </customer_4>
                     <homeless_5>
                         <text>Homeless</text>
+                        <style>default</style>
                     </homeless_5>
                 </options>
                 <allowempty>false</allowempty>
