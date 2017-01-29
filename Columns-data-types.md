@@ -10,10 +10,18 @@ Avaliable types:
 #String
 Short text (single line), recommended for names, addresses, alphanumeric codes.
 
+###`<length>`
+You must specify maximum string length (max number or characters in string), we recommend using the same value set in corresponding database column.
+
+Example: `<length>40</length>`
+
 #Text
 Long multiline text, recommended for descriptions, notes
 
-###Int
+###`<length>`
+See [String](#string)
+
+#Int
 Integer number, recommended for ages, years, ids
 
 #Bool
