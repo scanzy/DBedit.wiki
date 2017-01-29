@@ -153,7 +153,7 @@ Example:
 </manager>
 ```
 
-Option values will be sorted alphabetically (using option name, not text). If you want them to be sorted in a different way, you can set your custom order with numbers in option tag, after _ (like below).
+Option values will be **sorted alphabetically** (using option name, not text). If you want them to be sorted in a different way, you can set your custom order with numbers in option tag, after _ (like below).
 
 ```xml
 <options>
