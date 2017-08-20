@@ -11,7 +11,7 @@ DBedit can store relationships between entities, called **links**, for example _
 
 ## DBedit configuration
 
-DBedit reads and writes data from/to a mySQL database, so it has to be configured properly.
+DBedit reads and writes data from/to a MySQL or SQLite database, so it has to be configured properly.
 
 Configuration data is stored in **.xml files** inside "config" folder:
 
