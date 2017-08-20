@@ -6,6 +6,7 @@ Example:
 <?xml version="1.0" encoding="utf-8" ?>
 <root>
     <DB>
+        <driver>mysql</driver>
         <host>localhost</host>
         <name>dbedit</name>
         <user>user</user>
@@ -19,24 +20,27 @@ Example:
 </root>
 ```
 
-##Required tags
+## `<DB>`
+Use `mysql` or `sqlite` in `<driver>` tag to select the driver you want to use.
 
-###`<DB>` 
-Host, name, and credentials for database to connect to.
+### MySQL
+Host (ip or host name), db name, and credentials for MySQL database to connect to.
 
-###`<global><appname>` 
+Optional: port
+
+### SQLite
+Path to database file (relative to the app root). Example: `<file>directory/database.sqlite</file>`
+
+## `<global><appname>` 
 The title of this database. This will be shown as a title in every page (also in login page).
 
-##Optional tags
-
-###`<global><landpage>`
-Default: [empty] 
-Users are redirected to Dashboard page after login.
+### `<global><landpage>`
+OPTIONAL. Users are redirected to Dashboard page after login by default.
 
 You can set _mytype_ to be redirected to _mytype_ entries list page after login, where _mytype_ is some entitytype.
 
-###`<global><lang>`
-Default: [empty] Language is auto detected (based on browser and system settings)
+### `<global><lang>`
+OPTIONAL. Language is auto detected by default (based on browser and system settings)
 
 Pages are translated with data from json files from locales folder.
 You can set _mylang_ to translate pages in the specified language. 
