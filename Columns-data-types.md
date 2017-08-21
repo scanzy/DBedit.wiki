@@ -9,30 +9,30 @@ Avaliable types:
 - [date](#date)
 - [select](#select)
 
-#String
+# String
 Short text (single line), recommended for names, addresses, alphanumeric codes. 
 
 Column type in database: **varchar**
 
-###`<length>`
+### `<length>`
 You **must** specify maximum string length (max number or characters in string), we recommend using the same value set in corresponding database column.
 
 Example: `<length>40</length>`
 
-#Text
+# Text
 Long multiline text, recommended for descriptions, notes
 
 Column type in database: **text** 
 
-###`<length>`
+### `<length>`
 This tag is required. See [String](#string)
 
-#Int
+# Int
 Integer number, recommended for ages, years, ids
 
 Column type in database: **int** 
 
-###`<length>`
+### `<length>`
 You **must** specify maximum int field length (max bytes used for number), we recommend using the same size set in corresponding database column.
 
 The max/min allowed values are `+/- 2^(length*8 - 1)`
@@ -44,7 +44,7 @@ Examples:
 - `<length>3</length>` max/min values `+/- 8388608`
 - `<length>4</length>` max/min values `+/- 2147483648`
 
-###`<min> / <max>`
+### `<min> / <max>`
 Optional tags. With these you can specify custom minimum or maximum values.
 
 Default: min/max from `<length>` will be used
@@ -67,20 +67,20 @@ Full example:
 </columns>
 ```
 
-#Bool
+# Bool
 Boolean value (true or false), recommended for status flags (payed/not payed)
 
 Column type in database: **tinyint** (int with length 1)
 
-##`<on> / <off>`
+## `<on> / <off>`
 Required tags to specify text and style for _true_ (on) and _false (off) options.
 
-###`<text>`
+### `<text>`
 Required tag to set the displayname of the option inside this tag.
 
 Example: `<on><text>Yes</text></on>`
 
-###`<style>`
+### `<style>`
 Optional tag. Used to set some background color to options. Avaliable colors:
 
 - grey:  ` <style>default</style>`
@@ -111,17 +111,17 @@ Full example:
 </ismember>
 ```
 
-#Date
+# Date
 Date value, with day, month and year (4 digits). This type has not some extra tags.
 
 Column type in database: **date**
 
-#Select
+# Select
 Selectable value from a pre-defined set, recommended for categories (eg. Manager, Director, Customer)
 
 Column type in database: **varchar**
 
-##`<options>`
+## `<options>`
 Required tag: place options tags (tag name is option name) inside this. 
 
 Example:
@@ -173,7 +173,7 @@ Option values will be **sorted alphabetically** (using option name, not text). I
 
 If you have more than 10 options, make sure every options has the same amount of digits, so use 01, 02, etc.
 
-#Full example
+# Full example
 
 ```xml
         <columns>
